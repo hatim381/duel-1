@@ -1,0 +1,5 @@
+name: example_dbt
+version: '1.0'
+config-version: 2
+profile: example_dbt
+model-paths: [models]
